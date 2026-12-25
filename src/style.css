@@ -1,0 +1,31 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif;line-height:1.5;background:#f3f6f5;color:#17211f}
+header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;padding:1rem 4%;background:#0f3d37;color:#fff;font-size:1.3rem}
+main{max-width:1150px;margin:auto;padding:1rem}
+button,input,select,textarea{font:inherit;padding:.55rem .8rem;border:1px solid #c5d2cf;border-radius:8px;background:#fff;color:inherit}
+button{cursor:pointer;background:#0f766e;border-color:#0f766e;color:#fff}
+button.clair{background:#fff;color:#0f766e}
+button.danger{background:#b42318;border-color:#b42318;color:#fff}
+:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+#stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;padding:0;list-style:none}
+#stats li,article{background:#fff;border:1px solid #dce5e3;border-radius:12px}
+#stats li{padding:1rem}
+#stats b{display:block;font-size:1.6rem}
+.filtres{display:flex;flex-wrap:wrap;gap:.6rem}
+.filtres input{flex:1;min-width:200px}
+#message:not(:empty){padding:.7rem 1rem;background:#d8f3e5;border-radius:8px}
+#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem;margin-top:1rem}
+article{overflow:hidden}
+article div{padding:1rem}
+img{display:block;width:100%;height:150px;object-fit:cover;background:#cfe5e0}
+.actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+dialog{width:min(560px,94vw);border:0;border-radius:14px;padding:1.5rem}
+dialog::backdrop{background:#0008}
+label{display:block;margin-bottom:.7rem;font-weight:600}
+label input,label select,label textarea{display:block;width:100%;font-weight:400}
+.erreur{color:#b42318}
+dt{font-weight:600}dd{margin:0 0 .5rem}
+.btn {padding: 14px 16px;border: 1px solid;border-radius: 10px;font: inherit;font-size: 15px;line-height: 18px;text-decoration: none;cursor: pointer;}
+.btn-details { background: #0f766e; border-color: #2dd4bf; color: #fff; }
+.btn-edit    { background: transparent; border-color: #235c56; color: #5fb3a8;}
+.btn-delete  { background: #b42318; border-color: #f97066; color: #fff; }

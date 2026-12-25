@@ -1,0 +1,15 @@
+SET NAMES utf8mb4;
+INSERT INTO formation (id,intitulee,descr,categorie,Nom_du_formateur,niveau,Duree,prix,date_debut,nombre_places,imag,statut)
+VALUES 
+    (1,'HTML et CSS pour débutants', 'Découvrez les bases du web : structure des pages, mise en forme et responsive design.', 'Développement Web', 'Sara Alami', 'Debutant', 30, 1500.00, '2027-01-15', 20, 'https://example.com/images/html-css.jpg', 'Disponible'),
+    (2,'JavaScript moderne', 'Variables, fonctions, DOM, asynchrone et ES6+ avec des projets pratiques.', 'Développement Web', 'Karim Bennani', 'Intermediaire', 45, 2800.00, '2027-01-25', 25, 'https://example.com/images/javascript.jpg', 'Disponible'),
+    (3,'Node.js et API REST', 'Construire une API sécurisée avec Express et une base de données MySQL.', 'Développement Web', 'Youssef Tazi', 'Avance', 60, 3900.00, '2027-02-08', 15, 'https://example.com/images/nodejs.jpg', 'Complet'),
+    (4,'UI/UX Design avec Figma', 'Maquettes, prototypes interactifs et principes d''ergonomie.', 'Design', 'Imane Fassi', 'Debutant', 35, 2200.00, '2027-02-01', 18, 'https://example.com/images/figma.jpg', 'Disponible'),
+    (5,'Identité visuelle et branding', 'Créer un logo, une charte graphique et des supports de communication.', 'Design', 'Hajar Idrissi', 'Intermediaire', 40, 2600.00, '2027-02-15', 12, 'https://example.com/images/branding.jpg', 'Disponible'),
+    (6,'Réseaux sociaux et community management', 'Stratégie de contenu, calendrier éditorial et animation de communauté.', 'Marketing Digital', 'Salma Berrada', 'Debutant', 25, 1800.00, '2027-01-20', 30, 'https://example.com/images/social-media.jpg', 'Disponible'),
+    (7,'SEO et publicité en ligne', 'Référencement naturel, Google Ads et analyse des performances.', 'Marketing Digital', 'Omar Chraibi', 'Intermediaire', 32, 2400.00, '2027-03-01', 20, 'https://example.com/images/seo.jpg', 'Annule'),
+    (8,'Python pour l''analyse de données', 'Pandas, nettoyage de données et visualisations avec Matplotlib.', 'Data', 'Reda Lahlou', 'Intermediaire', 50, 3200.00, '2027-02-10', 22, 'https://example.com/images/python-data.jpg', 'Disponible'),
+    (9,'SQL et bases de données', 'Modélisation, requêtes, jointures et administration avec MySQL.', 'Data', 'Nadia Hammouti', 'Debutant', 28, 1700.00, '2027-01-18', 24, 'https://example.com/images/sql.jpg', 'Complet'),
+    (10,'Machine Learning appliqué', 'Modèles supervisés, évaluation et mise en production avec scikit-learn.', 'Data', 'Anas Kettani', 'Avance', 70, 4500.00, '2027-03-15', 14, 'https://example.com/images/machine-learning.jpg', 'Disponible'),
+    (11,'Leadership et gestion d''équipe', 'Communication, motivation et conduite du changement.', 'Management', 'Meryem Sebti', 'Intermediaire', 20, 2000.00, '2027-02-22', 16, NULL, 'Disponible'),
+    (12,'Gestion de projet Agile', 'Scrum, Kanban, planification et suivi d''un projet de A à Z.', 'Management', 'Tarik Amine', 'Avance', 36, 3000.00, '2027-03-08', 18, 'https://example.com/images/agile.jpg', 'Annule');
