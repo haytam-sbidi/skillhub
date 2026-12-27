@@ -66,24 +66,24 @@
 
     <form action="./ajouter.php" method="POST">
         <div class="fields">
-            <label class="full" name="intitulé">Intitulé
-                <input type="text">
+            <label class="full">Intitulé
+                <input type="text" name="intitulé">
             </label>
-            <label class="full" name="description">Description
-                <textarea rows="3"></textarea>
+            <label class="full">Description
+                <textarea rows="3" name="description"></textarea>
             </label>
-            <label name="categorie">Catégorie
-                <input type="text">
+            <label>Catégorie
+                <input type="text" name="categorie">
             </label>
-            <label name="formateur">Nom du formateur
-                <input type="text">
+            <label>Nom du formateur
+                <input type="text" name="formateur">
             </label>
-            <label name="niveau">Niveau
-                <select>
+            <label>Niveau
+                <select name="niveau">
                     <option value="">Choisir…</option>
                     <option value="Debutant">Débutant</option>
-                    <option value="Intermédiaire">Intermédiaire</option>
-                    <option value="Avancé">Avancé</option>
+                    <option value="Intermediaire">Intermédiaire</option>
+                    <option value="Avance">Avancé</option>
                 </select>
             </label>
             <label>Durée (heures)
@@ -100,8 +100,8 @@
             </label>
             <label>Statut
                 <select name="statut">
-                    <option>Disponible</option>
-                    <option>Complet</option>
+                    <option value="Disponible">Disponible</option>
+                    <option value="Complet">Complet</option>
                 </select>
             </label>
             <label class="full">URL de l’image

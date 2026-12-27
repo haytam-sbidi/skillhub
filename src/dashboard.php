@@ -77,9 +77,12 @@ function normaliserTitres(array $formations): ?array
 {
     // TODO : utiliser array_map, trim et ucfirst sur la clé title.
     // Conserver toutes les autres clés (id, trainer, duration, price).
-    $map = array_map(fn($n)=>trim($n), $formations);
-    
-    return null;
+    $map = array_map(function($formations){
+        $change = ucfirst(trim($formations['title']));
+        return $change;
+    }, $formations);
+
+    return $map;
 }
 
 /** Exercice 6 — Retourner les formations dont le prix est <= au budget. */
