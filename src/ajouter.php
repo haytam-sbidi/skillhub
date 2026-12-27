@@ -1,7 +1,5 @@
 <?php 
-// require_once __DIR__ . '/db.php';
 require_once __DIR__ .'/affichage.php';
-// require_once __DIR__ .'/index.php';
 $error = '';
 if ($_SERVER['REQUEST_METHOD']==='POST'){
     $intitule = trim((string)($_POST['intitulé'] ?? ''));

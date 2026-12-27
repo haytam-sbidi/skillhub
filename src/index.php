@@ -53,7 +53,7 @@
 
             <form action="supprimer.php" method="post">
                 <input type="hidden" name="id" value="<?= (int) $f['id'] ?>">
-                <button class="btn btn-delete" type="submit">Supprimer</button>
+                <button name="delete_id" class="btn btn-delete" type="submit" value="<?= htmlspecialchars($f['id']) ?>">Supprimer</button>
             </form>
         </div>
     </div>
