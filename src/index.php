@@ -47,8 +47,10 @@
             <strong><?= number_format((float) $f['prix'], 0, ',', ' ') ?> DH</strong>
         </p>
 
+        <p id="descr" class="infos" hidden><?= htmlspecialchars($f['descr']) ?></p>
+
         <div class="actions">
-            <a class="btn btn-details">Détails</a>
+            <a id="detail" class="btn btn-details">Détails</a>
             <a class="btn btn-edit" href="modifier.php?id=<?= (int) $f['id'] ?>">Modifier</a>
 
             <form action="supprimer.php" method="post">

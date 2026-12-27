@@ -132,6 +132,10 @@
 const btnajout = document.getElementById("btnajout")
 const fiche = document.getElementById("fiche")
 const cancelbtn = document.getElementById("cancelbtn")
+const detail = document.getElementById("detail")
+const descr = document.getElementById("descr")
+
+let descrbool = false
 
 cancelbtn.addEventListener("click",()=>{
   fiche.close()
@@ -139,4 +143,13 @@ cancelbtn.addEventListener("click",()=>{
 btnajout.addEventListener("click",(e)=>{
   e.preventDefault()
   fiche.showModal()
+})
+detail.addEventListener("click",()=>{
+  if(descrbool == false){
+    descr.removeAttribute("hidden")
+    descrbool = true
+  }else if(descrbool == true){
+    descr.setAttribute("hidden","true")
+    descrbool = false
+  }
 })
